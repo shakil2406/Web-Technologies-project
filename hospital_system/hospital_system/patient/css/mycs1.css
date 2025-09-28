@@ -1,0 +1,44 @@
+
+.center {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    
+    border-radius: 5px;
+}
+
+#para1 {
+    width: 50%;
+    padding: 10px;
+    background-color: #3498db;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+    margin: 0;
+}
+    .exp1 {
+    text-align: center;           
+    font-size: 26px;              
+    font-weight: bold;           
+    color: #333;                  
+    margin-bottom: 20px;         
+    padding: 10px 0;              
+    background-color: #e0f7fa;    
+    border-radius: 8px;           
+    
+        
+}
+
+

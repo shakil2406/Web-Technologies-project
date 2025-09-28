@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+    text-align: center; /* center text horizontally */
+}
+
+/* Center all divs, headings */
+div, h1, h2, h3, h4, h5, h6 {
+    text-align: center;
+}
+
+/* Form styling */
+form {
+    background-color: #ffffff;
+    display: inline-block;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+table {
+    margin: 0 auto; /* horizontally center table */
+    text-align: center; /* center text inside table cells */
+}
+
+/* Center table cells */
+td, th {
+    padding: 10px;
+    vertical-align: middle; /* vertical center */
+}
+
+    .exp1 {
+    text-align: center;           
+    font-size: 26px;              
+    font-weight: bold;           
+    color: #333;                  
+    margin-bottom: 20px;         
+    padding: 10px 0;              
+    background-color: #e0f7fa;    
+    border-radius: 8px;           
+    
+        
+}
